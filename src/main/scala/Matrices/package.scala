@@ -4,8 +4,8 @@ import scala.util.Random
 package object Matrices {
   /** ****************************************************************************
    * AUTORES
-   * Samuel Galindo Cuevas - 202177491
-   * Nicolas Herrera Marulanda - 202182551
+   * Samuel Galindo Cuevas
+   * Nicolas Herrera Marulanda
    * **************************************************************************** */
 
   /** ****************************************************************************
