@@ -19,7 +19,7 @@ let idioma = idiomaInicial(), modo = "filas", hilos = tope, vez = 0, estado = ""
 function escribir() {
   const t = TEXTOS[idioma];
   document.documentElement.lang = idioma;
-  document.title = t.titulo;
+  document.title = uno("h1 img").alt = t.titulo;
   todos("[data-t]").forEach((e) => (e.textContent = t[e.dataset.t]));
   todos("[data-idioma]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.idioma === idioma));
   todos("[data-modo]").forEach((b) => {

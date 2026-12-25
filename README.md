@@ -1,10 +1,12 @@
-# Matrices en paralelo
+<h1><img src="web/nombre.svg" alt="Matrices en paralelo" width="420"></h1>
 
 Tres formas de multiplicar matrices en Scala, cada una en versión normal y en versión paralela. Es un trabajo de la Universidad del Valle, de 2023.
 
 ## Página
 
 En `web/` hay dos telares que multiplican las mismas dos matrices de 960 por 960. El de la izquierda usa un hilo y el de la derecha hasta ocho. Cada celda del resultado sale de cruzar una fila con una columna, así que el resultado se dibuja como una tela.
+
+![Los dos telares, el de ocho hilos ya terminó](docs/telares.jpg)
 
 Primero se hace la multiplicación completa y se anota cuándo empezó y terminó cada tarea. Después se repite en cámara lenta con esos tiempos. Los milisegundos son los de ese computador y ese navegador.
 

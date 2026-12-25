@@ -11,7 +11,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 body { height: 100dvh; overflow: hidden; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; padding: 0 40px; color: #fff; background: var(--fondo); }
 
 header { display: flex; align-items: center; gap: 28px; padding: 12px 0 8px; font-size: 18px; }
-h1 { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 32px; line-height: 1.1; white-space: nowrap; }
+h1 { margin-right: auto; line-height: 0; }
+h1 img { height: 56px; }
 header a { color: inherit; text-underline-offset: 4px; }
 .idiomas { flex: none; }
 .idiomas button { padding: 2px 9px; line-height: 1; opacity: .75; }
@@ -47,7 +48,7 @@ footer { display: flex; align-items: center; justify-content: center; gap: clamp
 #tejer:active, #tejer.hundido { translate: 0 6px; box-shadow: 0 1px 0 var(--tinta); }
 
 @media (min-width: 1700px) and (min-height: 900px) {
-  h1 { font-size: 38px; } header { font-size: 21px; } .veces { font-size: 24px; width: 210px; } .veces b { font-size: 96px; }
+  h1 img { height: 70px; } header { font-size: 21px; } .veces { font-size: 24px; width: 210px; } .veces b { font-size: 96px; }
   .telar { --lado: min(100cqh - 92px, (100cqw - 420px) / 2); }
   .modos { font-size: 25px; } .modos small { font-size: 19px; } .carretes svg { width: 38px; } #tejer { font-size: 28px; }
 }
@@ -63,7 +64,7 @@ footer { display: flex; align-items: center; justify-content: center; gap: clamp
 @media (orientation: portrait) and (max-width: 760px) {
   body { padding: 0 14px; }
   header { gap: 10px; padding: 10px 0 4px; font-size: 16px; }
-  h1 { gap: 8px; font-size: clamp(17px, 5.2vw, 23px); } h1 img { width: 28px; height: 28px; }
+  h1 img { height: clamp(26px, 8.8vw, 40px); }
   .idiomas button { padding: 6px; }
   main { gap: 4px; }
   .telar { --lado: min(100cqw - 60px, (100cqh - 172px) / 2); }
@@ -74,7 +75,7 @@ footer { display: flex; align-items: center; justify-content: center; gap: clamp
   .carretes svg { width: clamp(22px, 6.6vw, 28px); } #tejer { padding: 5px 20px 6px; font-size: 20px; }
 }
 @media (max-height: 480px) and (orientation: landscape) {
-  body { padding: 0 20px; } header { padding: 4px 0 2px; } h1 { font-size: 22px; } h1 img { width: 26px; height: 26px; }
+  body { padding: 0 20px; } header { padding: 4px 0 2px; } h1 img { height: 34px; }
   .telar { --lado: min(100cqh - 46px, (100cqw - 260px) / 2); }
   .viga { height: 28px; font-size: 17px; border-width: 3px; padding: 0 14px; } .viga.abajo { height: 16px; }
   .veces { width: 120px; font-size: 16px; } .veces b { font-size: 46px; }
@@ -82,6 +83,6 @@ footer { display: flex; align-items: center; justify-content: center; gap: clamp
   .carretes svg { width: 23px; } #tejer { font-size: 18px; padding: 3px 18px 4px; box-shadow: 0 5px 0 var(--tinta); }
 }
 @media (max-width: 345px) {
-  body { padding: 0 10px; } header { gap: 6px; font-size: 14px; } h1 { font-size: 16px; gap: 6px; } h1 img { width: 24px; height: 24px; }
+  body { padding: 0 10px; } header { gap: 6px; font-size: 14px; } .viga { padding: 0 9px; font-size: 16px; }
   .carretes svg { width: 20px; } #tejer { padding: 4px 12px 5px; font-size: 18px; }
 }
