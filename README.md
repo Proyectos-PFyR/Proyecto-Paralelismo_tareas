@@ -4,6 +4,8 @@ Tres formas de multiplicar matrices en Scala, cada una en versión normal y en v
 
 ## Página
 
+Se puede ver en https://proyecto-paralelismotareas.vercel.app
+
 En `web/` hay dos telares que multiplican las mismas dos matrices de 960 por 960. El de la izquierda usa un hilo y el de la derecha hasta ocho. Cada celda del resultado sale de cruzar una fila con una columna, así que el resultado se dibuja como una tela.
 
 ![Los dos telares, el de ocho hilos ya terminó](docs/telares.jpg)
